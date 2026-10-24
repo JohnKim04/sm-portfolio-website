@@ -4,6 +4,7 @@ import Bio from './_components/Bio/Bio';
 import Hobbies from './_components/Hobbies/Hobbies';
 import Philosophy from './_components/Philosophy/Philosophy';
 import Play from './_components/Play/Play';
+// import Writing from './_components/Writing/writing'
 
 export default function About() {
   const darkMode = useDarkModeSwitch();
@@ -16,6 +17,7 @@ export default function About() {
       <Philosophy />
       <Hobbies />
       <Play />
+      {/* <Writing /> */}
     </main>
   );
 }
