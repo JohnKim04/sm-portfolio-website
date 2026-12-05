@@ -52,6 +52,14 @@ export default async function Home() {
 
   const caseStudyInformation: CaseStudyProps[] = [
     {
+      org: 'Figma',
+      purpose: 'Full Time',
+      desc: 'Bringing context to the canvas',
+      src: '/figma/figmaTile.png',
+      alt: 'Figma Project',
+      linkurl: '/figma',
+    },
+    {
       org: 'Reddit',
       purpose: 'Contract Work',
       desc: 'Driving conversation amongst baseball fans',

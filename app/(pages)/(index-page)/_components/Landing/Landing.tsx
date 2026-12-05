@@ -174,19 +174,3 @@ export default function Landing() {
     </section>
   );
 }
-
-// type StatusesProps = {
-//   heading: string;
-//   text: string;
-// };
-
-// function Statuses({ heading, text }: StatusesProps) {
-//   return (
-//     <div className="flex flex-col w-[28%]">
-//       <h3 className="text-[#A3A3A4] text-[14px] font-normal tracking-[0.56px] font-outfit">
-//         {heading}
-//       </h3>
-//       <p className="text-xs tracking-[0.24px]">{text}</p>
-//     </div>
-//   );
-// }

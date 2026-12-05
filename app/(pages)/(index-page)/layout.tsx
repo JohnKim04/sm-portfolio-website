@@ -1,9 +1,9 @@
 import type { Metadata } from 'next';
-import '../.././globals.css';
+// @ts-ignore: Next.js handles the global stylesheet import.
+import '../../globals.css';
 import Navbar from '../_components/Navbar/Navbar';
 import Footer from '../_components/Footer/Footer';
 import { spaceGrotesk, dmSans, outfit } from '../../_fonts';
-import '../../globals.css';
 
 export const metadata: Metadata = {
   title: 'Samantha Mah | Portfolio',
