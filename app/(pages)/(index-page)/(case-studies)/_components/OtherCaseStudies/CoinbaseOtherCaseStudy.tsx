@@ -5,7 +5,7 @@ export default function CoinbaseCaseStudyThumbnail() {
   const org = 'Coinbase';
   const purpose = 'Internship';
   const desc = 'Crafting unified and efficient design systems';
-  const src = '/coinbase/coinbaseTile.webp';
+  const src = '/coinbase/landingHeroImage.webp';
   const alt = 'Coinbase Project';
   const linkurl = '/coinbase';
 

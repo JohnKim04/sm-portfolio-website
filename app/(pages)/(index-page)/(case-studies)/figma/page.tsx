@@ -28,13 +28,13 @@ export default function FigmaCaseStudy() {
       <section id="The Work">
         <TheWork />
       </section>
-      <section id="Impact">
+      {/* <section id="Impact">
         <Impact />
-      </section>
-      <section id="Reflection">
+      </section> */}
+      {/* <section id="Reflection">
         <Reflection />
-      </section>
-      <PhotoCarousel />
+      </section> */}
+      {/* <PhotoCarousel /> */}
       <DividerLine />
       <NextCaseStudies />
     </main>

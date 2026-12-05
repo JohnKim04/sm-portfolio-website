@@ -4,32 +4,32 @@ import Image from 'next/image';
 
 export default function Summary() {
   const responsibilities = [
-    'Market research',
-    'Visual Design',
-    'Usability testing',
-    'Developer handoff',
+    'Interaction design',
+    'Visual design',
+    'Evals & hillclimbing',
     'Specs & documentation',
+    'Developer handoff',
   ].join('\n');
 
   const partners = [
-    'Accessibility',
-    'Content',
-    'Motion',
-    'Engineering',
+    'Product',
     'UX Research',
+    'Data Science',
+    'Copywriting',
+    'Engineering',
   ].join('\n');
 
   return (
     <section className="flex flex-col gap-10">
       <RevealWrapper>
         <div className="grid grid-cols-3 grid-rows-2 gap-10">
-          <HeadingBody h="My Role" p="Product Design Intern" />
-          <HeadingBody h="Timeline" p="June - September 2025, 12 weeks" />
-          <HeadingBody h="Team" p="Design Systems" />
+          <HeadingBody h="My Role" p="Lead Product Designer" />
+          <HeadingBody h="Timeline" p="March - Present" />
+          <HeadingBody h="Team" p="FigJam, Figma Slides" />
           <div>
-            <HeadingBody h="Tools" p="Figma, Figjam, Storybook" />
+            <HeadingBody h="Tools" p="Figma, Codex, Claude, Linear" />
             <Image
-              src="/coinbase/tools.webp"
+              src="/figma/tools.png"
               alt="Tools Used"
               width={200}
               height={40}
@@ -42,15 +42,15 @@ export default function Summary() {
         <div className="mt-20">
           <HeadingBody
             h="Context"
-            p={`Coinbase is the largest cryptocurrency exchange serving over 100 million retail and institutional investors, businesses, and developers. Across Coinbase's suite of products, users can buy, sell, transfer, and store cryptocurrency.\n\nCoinbase Design System (CDS) is a cross-platform component library that has high adoption in every Coinbase product.`}
+            p={`FigJam empowers teams to build better products, together. Define ideas, align on decisions, and move work forward. Figma Slides makes it easier than ever for teams to co-create narratives and engage audience. \n\nThese companion tools within Figma work together to take teams from open-ended brainstorming to polished presentations and support real-time multiplayer collaboration.`}
           />
         </div>
-        <div className="mt-20">
+        {/* <div className="mt-20">
           <HeadingBody
             h="Where I come in"
             p={`During the summer of 2025, I had the opportunity to intern on CDS. It was my first time doing systems design work, and I was able to become a more wholistic product designer with an expand skillset and a systems thinking approach. I collaborated with several XFN partners on three projects over the course of 12-weeks, two of which were shipped during my internship, and one which is on the roadmap to be shipped during Q4.`}
           />
-        </div>
+        </div> */}
       </RevealWrapper>
     </section>
   );
