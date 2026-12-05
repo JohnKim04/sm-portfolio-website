@@ -14,25 +14,25 @@ export default function Landing() {
     <section
       className="flex flex-col h-[100vh] items-center justify-start gap-5 relative mx-[-40%] -mt-[80px] pt-[calc(80px+2.5rem)] overflow-hidden"
       style={{
-        backgroundColor: '#0052FF',
+        backgroundColor: '#4E4BFD',
       }}
     >
       <ImageWithModal
-        src="/coinbase/coinbaseLogo.webp"
-        alt="Coinbase Logo"
+        src="/figma/figmaTile.webp"
+        alt="Figma Logo"
         width={100}
         height={100}
         className="h-[30px] w-auto z-10"
       />
       <h2 className="text-center text-white w-[1000px]">
-        Crafting unified and efficient design systems
+        Bringing context to the canvas
       </h2>
       <h4 className="text-white text-center">3 min read</h4>
       <LoadingImage
-        src="/coinbase/landingHeroImage.webp"
+        src="/figma/figmaTile.png"
         width={1000}
         height={1000}
-        alt="Coinbase Desktop Mockup"
+        alt="Figma Desktop Mockup"
         className="w-[1120px] -mb-[100px]"
       />
       <div className="absolute top-[85vh] z-50">
