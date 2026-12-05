@@ -24,7 +24,7 @@ export default function Summary() {
       <RevealWrapper>
         <div className="grid grid-cols-3 grid-rows-2 gap-10">
           <HeadingBody h="My Role" p="Lead Product Designer" />
-          <HeadingBody h="Timeline" p="March - Present" />
+          <HeadingBody h="Timeline" p="2026 - Present" />
           <HeadingBody h="Team" p="FigJam, Figma Slides" />
           <div>
             <HeadingBody h="Tools" p="Figma, Codex, Claude, Linear" />
