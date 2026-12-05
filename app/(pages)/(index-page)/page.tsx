@@ -83,14 +83,14 @@ export default async function Home() {
       alt: 'Paramount Logo',
       linkurl: '/paramount/EPG',
     },
-    {
-      org: 'Paramount+',
-      purpose: 'Internship',
-      desc: 'Guiding users during video playback error',
-      src: emImageUrl || '/paramount/logo.svg', // Fallback to logo if S3 image not found
-      alt: 'Paramount Logo',
-      linkurl: '/paramount/errorMessaging',
-    },
+    // {
+    //   org: 'Paramount+',
+    //   purpose: 'Internship',
+    //   desc: 'Guiding users during video playback error',
+    //   src: emImageUrl || '/paramount/logo.svg', // Fallback to logo if S3 image not found
+    //   alt: 'Paramount Logo',
+    //   linkurl: '/paramount/errorMessaging',
+    // },
     {
       org: 'HackDavis 2024',
       purpose: 'Contract Work',
