@@ -71,7 +71,7 @@ export default async function Home() {
       org: 'Coinbase',
       purpose: 'Internship',
       desc: 'Crafting unified and efficient design systems',
-      src: '/coinbase/coinbaseTile.webp',
+      src: '/coinbase/landingHeroImage.webp',
       alt: 'Coinbase case study',
       linkurl: '/coinbase',
     },
