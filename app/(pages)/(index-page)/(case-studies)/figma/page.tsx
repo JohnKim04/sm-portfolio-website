@@ -18,7 +18,7 @@ export default function FigmaCaseStudy() {
   ];
 
   return (
-    <main className="bg-white text-black flex flex-col px-case-study gap-20 pt-[80px]">
+    <main className="bg-white text-black flex flex-col px-case-study gap-20 pt-[80px] overflow-x-clip">
       <TableOfContents sections={pageContents} />
       <Landing />
       <Confidentiality />

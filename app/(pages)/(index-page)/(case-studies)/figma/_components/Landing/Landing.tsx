@@ -12,7 +12,7 @@ export default function Landing() {
 
   return (
     <section
-      className="flex flex-col h-[100vh] items-center justify-start gap-5 relative mx-[-40%] -mt-[80px] pt-[calc(80px+2.5rem)] overflow-hidden"
+      className="flex flex-col h-[100vh] items-center justify-start gap-5 relative mx-[calc(50%-50vw)] -mt-[80px] pt-[calc(80px+2.5rem)] overflow-hidden"
       style={{
         backgroundColor: '#4E4BFD',
       }}
