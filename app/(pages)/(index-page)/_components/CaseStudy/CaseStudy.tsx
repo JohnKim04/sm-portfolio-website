@@ -24,10 +24,10 @@ export default function CaseStudy(props: CaseStudyProps) {
     <div className="flex flex-col items-start w-full">
       <Link
         href={linkurl}
-        className={`flex flex-col relative items-center bg-[#F9F9FB] w-full rounded-xl group ${linkurl === '/paramount/EPG' || linkurl === '/paramount/errorMessaging' ? 'pl-[5%] pr-0' : 'px-[5%]'}`}
+        className={`flex flex-col relative items-center bg-[#F9F9FB] w-full aspect-[80/63] rounded-xl group ${linkurl === '/paramount/EPG' || linkurl === '/paramount/errorMessaging' ? 'pl-[5%] pr-0' : 'px-[5%]'}`}
       >
         {/* Images */}
-        <div className={`w-full aspect-[8/7] relative ${linkurl === '/hackdavis' || linkurl === '/reddit' || linkurl === '/paramount/EPG' || linkurl === '/paramount/errorMessaging' ? 'overflow-hidden' : ''}`}>
+        <div className={`w-full flex-1 min-h-0 relative ${linkurl === '/hackdavis' || linkurl === '/reddit' || linkurl === '/paramount/EPG' || linkurl === '/paramount/errorMessaging' ? 'overflow-hidden' : ''}`}>
           <Image
             src={src}
             alt={alt}
