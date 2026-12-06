@@ -11,36 +11,27 @@ export default function Navbar() {
 
   const bgColor = 'bg-black';
 
-  // On about page, always use white text for About nav item
-  const bgAboutText = pathname === '/about' ? bgColor : '';
-  const bgAboutTextColor = pathname === '/about' ? 'text-white' : 'text-black';
+  const isAbout = pathname === '/about';
+  const isPlay = pathname === '/play';
+  const isWork = !isAbout && !isPlay && pathname !== '/login';
+  const animatePill = pathname === '/' || pathname === '/about' || pathname === '/play';
 
-  const bgWorkText =
-    pathname === '/' ||
-    pathname === '/hackdavis' ||
-    pathname === '/sage' ||
-    pathname === '/paramount/EPG' ||
-    pathname === '/paramount/errorMessaging' ||
-    pathname === '/reddit' ||
-    pathname === '/coinbase'
-      ? bgColor
-      : '';
+  const bgAboutText = isAbout ? bgColor : '';
+  const bgAboutTextColor = isAbout ? 'text-white' : 'text-black';
 
-  const bgWorkTextColor =
-    pathname === '/' ||
-    pathname === '/hackdavis' ||
-    pathname === '/sage' ||
-    pathname === '/paramount/EPG' ||
-    pathname === '/paramount/errorMessaging' ||
-    pathname === '/reddit' ||
-    pathname === '/coinbase'
-      ? 'text-white'
-      : pathname === '/about' && darkMode
-      ? 'text-white'
-      : 'text-black';
+  const bgWorkText = isWork ? bgColor : '';
+  const bgWorkTextColor = isWork
+    ? 'text-white'
+    : isAbout && darkMode
+    ? 'text-white'
+    : 'text-black';
 
-  const bgPlayText = pathname === '/play' ? bgColor : '';
-  const bgPlayTexColor = pathname === '/play' ? 'text-white' : pathname === '/about' && darkMode ? 'text-white' : 'text-black';
+  const bgPlayText = isPlay ? bgColor : '';
+  const bgPlayTexColor = isPlay
+    ? 'text-white'
+    : isAbout && darkMode
+    ? 'text-white'
+    : 'text-black';
 
   const invisible = pathname === '/login';
 
@@ -70,14 +61,14 @@ export default function Navbar() {
 
   return !invisible ? (
     <header
-      className={`fixed top-0 z-50 flex w-full justify-center bg-transparent pt-6 transition-all duration-300  ${isVisible ? 'opacity-1 translate-y-0' : 'opacity-0 -translate-y-full'}`}
+  className={`fixed top-0 z-50 flex w-full justify-center bg-transparent pt-6 transition-opacity duration-300 ${isVisible ? 'opacity-100' : 'pointer-events-none opacity-0'}`}
     >
       <nav
         className={`flex items-center justify-center w-fit bg-white/40 backdrop-blur-[32px] border border-white/20 ${pathname === '/about' && darkMode ? 'text-white' : 'text-black'} rounded-full font-dm-sans shadow-navbar`}
       >
         <ul className="flex items-center gap-6 p-2 h-[64px] font-dm-sans text-xl leading-none">
           {navItems.map((item, index) => (
-            <NavItem key={item.href} {...item} customSpacing={index === 0 ? '-mr-3' : ''} />
+            <NavItem key={item.href} {...item} animatePill={animatePill} customSpacing={index === 0 ? '-mr-3' : ''} />
           ))}
         </ul>
       </nav>

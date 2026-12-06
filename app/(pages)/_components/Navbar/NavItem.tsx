@@ -10,6 +10,7 @@ interface NavItemProps {
   textColor: string;
   newTab?: boolean;
   customSpacing?: string;
+  animatePill?: boolean;
 }
 
 export default function NavItem({
@@ -19,6 +20,7 @@ export default function NavItem({
   textColor,
   newTab,
   customSpacing = '',
+  animatePill,
 }: NavItemProps) {
   const isSelected = bgColor !== '';
   const roundedClass = isSelected ? 'rounded-full' : 'rounded-xl';
@@ -28,7 +30,7 @@ export default function NavItem({
       <li className={`relative flex items-center py-2 px-6 pl-0 h-[48px] ${roundedClass} text-[18px] ${customSpacing}`}>
         {isSelected && (
           <motion.div
-            layoutId="activeNavBg"
+            layoutId={animatePill ? 'activeNavBg' : undefined}
             className={`absolute inset-0 ${bgColor} ${roundedClass}`}
             transition={{ type: 'spring', stiffness: 380, damping: 30 }}
           />
@@ -43,7 +45,7 @@ export default function NavItem({
       <li className={`relative flex items-center py-2 px-6 h-[48px] ${roundedClass} text-[18px] ${customSpacing}`}>
         {isSelected && (
           <motion.div
-            layoutId="activeNavBg"
+            layoutId={animatePill ? 'activeNavBg' : undefined}
             className={`absolute inset-0 ${bgColor} ${roundedClass}`}
             transition={{ type: 'spring', stiffness: 380, damping: 30 }}
           />
