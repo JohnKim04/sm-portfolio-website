@@ -58,6 +58,7 @@ export default async function Home() {
       src: '/figma/figmaTile.png',
       alt: 'Figma Project',
       linkurl: '/figma',
+      imgPosition:"center"
     },
     {
       org: 'Reddit',

@@ -12,6 +12,7 @@ export type CaseStudyProps = {
   alt: string;
   linkurl: string;
   flip?: boolean;
+  imgPosition?: 'top' | 'center' | 'bottom';
 };
 
 export default function CaseStudy(props: CaseStudyProps) {

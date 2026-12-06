@@ -6,8 +6,14 @@ import { useState } from 'react';
 import CaseStudy, { CaseStudyProps } from './CaseStudy';
 
 export default function LoadingCaseStudy(props: CaseStudyProps) {
-  const { org, purpose, desc, src, srcMobile, alt, linkurl } = props;
+  const { org, purpose, desc, src, srcMobile, alt, linkurl, imgPosition = 'bottom' } = props;
   const [isLoading, setIsLoading] = useState(true);
+
+const positionClass = {
+  top: 'object-top',
+  center: 'object-center',
+  bottom: 'object-bottom',
+}[imgPosition];
 
   return (
     <div className="flex flex-col items-start w-full">
@@ -21,7 +27,7 @@ export default function LoadingCaseStudy(props: CaseStudyProps) {
             src={src}
             alt={alt}
             fill
-            className="object-contain object-bottom translate-y-16 hover:cursor-pointer z-10 group-hover:scale-105 duration-500 origin-bottom"
+            className={`object-contain ${positionClass} translate-y-16 hover:cursor-pointer z-10 group-hover:scale-105 duration-500 origin-bottom`}
             unoptimized
             onLoad={() => setIsLoading(false)}
           />
