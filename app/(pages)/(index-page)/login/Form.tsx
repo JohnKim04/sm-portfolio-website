@@ -13,6 +13,7 @@ export type FormProps = {
 export default function Form({ callBackURL, password }: FormProps) {
   const router = useRouter();
   const [errorMessage, setErrorMessage] = useState('');
+  const [submitted, setSubmitted] = useState(false);
 
   useEffect(() => {
     const checkPassword = async () => {
@@ -36,6 +37,7 @@ export default function Form({ callBackURL, password }: FormProps) {
   const handleSubmit = async (e: FormEvent<HTMLFormElement>) => {
     e.preventDefault();
     const formData = new FormData(e.currentTarget);
+    setSubmitted(true);
 
     const result = await signIn('credentials', {
       password: formData.get('password'),
@@ -43,6 +45,7 @@ export default function Form({ callBackURL, password }: FormProps) {
     });
 
     if (!result?.ok) {
+      setSubmitted(false);
       setErrorMessage('Sorry, but that password is incorrect.');
     } else {
       router.replace(callBackURL);
@@ -96,7 +99,11 @@ export default function Form({ callBackURL, password }: FormProps) {
           </div>
         )}
         <button
-          className="flex items-center justify-center w-full h-10 p-2 bg-[#1E46CC] rounded-lg text-white"
+          className={`flex items-center justify-center w-full h-10 p-2 rounded-lg text-white transition-colors ${
+            submitted
+              ? 'bg-[#142D84]'
+              : 'bg-[#1E46CC] hover:bg-[#1939A8] active:bg-[#142D84]'
+          }`}
           type="submit"
         >
           Continue
