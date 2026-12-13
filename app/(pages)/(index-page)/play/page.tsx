@@ -7,8 +7,8 @@ export const metadata: Metadata = {
 
 export default function PlayPage() {
   return (
-    <main className="flex min-h-screen flex-col overflow-x-clip bg-dark-bg pt-32 font-dm-sans text-white">
-      <Play />
+    // Dark theme, kept for reuse: bg-dark-bg text-white
+    <main className="flex min-h-screen flex-col overflow-x-clip bg-white pt-32 font-dm-sans text-black">      <Play />
     </main>
   );
 }

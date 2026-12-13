@@ -14,8 +14,9 @@ export default function Navbar() {
   const isWork = !isAbout && !isPlay && pathname !== '/login';
   const animatePill = pathname === '/' || pathname === '/about' || pathname === '/play';
 
-  // /play is the only dark page
-  const idleText = isPlay ? 'text-white' : 'text-black';
+  // /play is white for now. If it goes dark again, restore:
+  // const idleText = isPlay ? 'text-white' : 'text-black';
+  const idleText = 'text-black';
 
   const bgAboutText = isAbout ? bgColor : '';
   const bgAboutTextColor = isAbout ? 'text-white' : idleText;
