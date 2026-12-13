@@ -1,0 +1,32 @@
+'use client';
+export default function FunText() {
+  const scrollToBookshelf = () => {
+    document
+      .getElementById('bookshelf')
+      ?.scrollIntoView({ behavior: 'smooth' });
+  };
+
+  return (
+    <div className="flex flex-col items-center gap-10">
+      <div>
+        <p
+          className="text-[80px] tracking-[1.6px] -rotate-[8deg] text-center hover:cursor-pointer"
+          onClick={scrollToBookshelf}
+        >
+          How I wander
+        </p>
+      </div>
+      {/* <Line /> */}
+    </div>
+  );
+}
+
+function Line() {
+  return (
+    <div className="h-[200px] w-full mt-16 mb-16">
+      <div className="h-[200px] w-full relative flex justify-center overflow-hidden animate-grow">
+        <div className="h-[200px] w-[1px] bg-white absolute"></div>
+      </div>
+    </div>
+  );
+}

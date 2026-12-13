@@ -1,3 +1,5 @@
+'use client';
+
 import AutoScroll from 'embla-carousel-auto-scroll';
 import useEmblaCarousel from 'embla-carousel-react';
 import Image from 'next/image';
@@ -9,7 +11,6 @@ export default function Play() {
   return (
     <section
       className="flex flex-col pl-[15%] pr-[15%] gap-[192px]"
-      id="dark-mode"
     >
       <RevealWrapper>
         <FunText />
@@ -22,13 +23,16 @@ export default function Play() {
 
 function BookShelf() {
   return (
-    <div className="flex flex-col items-center gap-10 w-[70vw]">
+    <div
+      id="bookshelf"
+      className="flex flex-col items-center gap-10 w-[90vw] scroll-mt-32"
+    >
       <div className="flex flex-col items-center gap-4">
         <h3 className="text-4xl tracking-[0.72px]">On my bookshelf</h3>
-        <p>
+        {/* <p>
           Since 2021, I've set a goal to read 52 books a year. Here are some of
           the standouts:
-        </p>
+        </p> */}
       </div>
       <div className="flex relative h-[60vh] justify-center pt-10 group gap-8">
         <Image
@@ -62,6 +66,30 @@ function BookShelf() {
         <Image
           src="/about/books/book5.png"
           alt="book 5"
+          width={1000}
+          height={1000}
+          className="w-auto h-[257px] rounded-lg z-[1] transition-transform duration-500 -translate-x-[85%] rotate-[13deg] group-hover:translate-x-0 group-hover:rotate-0"
+        />
+
+        <Image
+          src="/about/books/book6.png"
+          alt="book 6"
+          width={1000}
+          height={1000}
+          className="w-auto h-[257px] rounded-lg z-[1] transition-transform duration-500 -translate-x-[85%] rotate-[13deg] group-hover:translate-x-0 group-hover:rotate-0"
+        />
+
+        <Image
+          src="/about/books/book7.png"
+          alt="book 7"
+          width={1000}
+          height={1000}
+          className="w-auto h-[257px] rounded-lg z-[1] transition-transform duration-500 -translate-x-[85%] rotate-[13deg] group-hover:translate-x-0 group-hover:rotate-0"
+        />
+
+        <Image
+          src="/about/books/book8.png"
+          alt="book 8"
           width={1000}
           height={1000}
           className="w-auto h-[257px] rounded-lg z-[1] transition-transform duration-500 -translate-x-[85%] rotate-[13deg] group-hover:translate-x-0 group-hover:rotate-0"
