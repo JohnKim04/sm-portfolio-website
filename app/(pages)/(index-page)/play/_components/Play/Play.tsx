@@ -21,41 +21,39 @@ export default function Play() {
   );
 }
 
-// Resting position of each book, left to right. Tilts are deliberately uneven
-// and alternate direction, like books tossed down by hand.
-const bookFan = [
-  'z-[8] translate-x-[52%] -rotate-[16deg]',
-  'z-[7] translate-x-[37%] rotate-[7deg]',
-  'z-[6] translate-x-[22%] -rotate-[11deg]',
-  'z-[5] translate-x-[7%] rotate-[4deg]',
-  'z-[4] -translate-x-[7%] -rotate-[6deg]',
-  'z-[3] -translate-x-[22%] rotate-[12deg]',
-  'z-[2] -translate-x-[37%] -rotate-[3deg]',
-  'z-[1] -translate-x-[52%] rotate-[17deg]',
+// Resting tilt for each book, in reading order
+const bookTilts = [
+  '-rotate-[5deg]',
+  'rotate-[3deg]',
+  '-rotate-[2deg]',
+  'rotate-[6deg]',
+  'rotate-[4deg]',
+  '-rotate-[6deg]',
+  'rotate-[2deg]',
+  '-rotate-[3deg]',
 ];
 
 function BookShelf() {
   return (
     <div
       id="bookshelf"
-      className="flex flex-col items-center gap-10 w-full scroll-mt-32"
+      className="flex flex-col items-center gap-20 w-full scroll-mt-32"
     >
-      <div className="flex flex-col items-center gap-4">
+      <div className="flex flex-col items-center gap-4 w-full">
         <h3 className="text-4xl tracking-[0.72px]">On my bookshelf</h3>
-        {/* <p>
-          Since 2021, I've set a goal to read 52 books a year. Here are some of
-          the standouts:
-        </p> */}
+        <p>
+          Books that inspired me, made me think, and made me feel
+        </p>
       </div>
-      <div className="flex relative h-[60vh] justify-center pt-10 group gap-3">
-        {bookFan.map((fanClasses, i) => (
+      <div className="grid w-full grid-cols-4 px-6 gap-x-8 gap-y-24 md:px-12 md:gap-x-16 lg:px-20 lg:gap-x-28">
+        {bookTilts.map((_, i) => (
           <Image
             key={i}
             src={`/about/books/book${i + 1}.png`}
             alt={`book ${i + 1}`}
             width={1000}
             height={1000}
-            className={`w-auto h-[min(257px,17vw)] transition-transform duration-500 group-hover:translate-x-0 group-hover:rotate-0 ${fanClasses}`}
+            className={`h-auto w-full transition-transform duration-300 hover:-translate-y-2 hover:rotate-0 motion-reduce:transition-none ${bookTilts[i]}`}
           />
         ))}
       </div>
@@ -131,8 +129,8 @@ function CameraRoll() {
   );
 
   return (
-    <div className="flex flex-col items-center gap-10 pb-[80px] -mt-[220px]">
-      <div className="flex flex-col items-center gap-4">
+    <div className="flex flex-col items-center gap-20 pb-[80px]">
+      <div className="flex flex-col items-center gap-4 w-full">
         <h3 className="text-4xl tracking-[0.72px]">From my camera roll</h3>
         <p>
           Capturing the beauty of the world through film and practicing the art
@@ -173,7 +171,7 @@ function CarouselSlide({ imgUrl, imgCaption }: CarouselSlideProps) {
         loading="eager"
         priority={false}
       />
-      <h4 className="text-center font-spaceGrotesk pt-2 transition-all opacity-0 -translate-y-8 group-hover:opacity-100 z-10 relative">
+      <h4 className="text-center font-spaceGrotesk pt-2 transition-all opacity-0 -translate-y-8 group-hover:opacity-100 group-hover:translate-y-0 z-10 relative">
         {imgCaption}
       </h4>
     </div>

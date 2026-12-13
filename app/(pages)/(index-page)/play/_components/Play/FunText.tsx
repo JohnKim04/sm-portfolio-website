@@ -1,4 +1,8 @@
 'use client';
+import { Instrument_Serif } from 'next/font/google';
+
+const instrumentSerif = Instrument_Serif({ subsets: ['latin'], weight: '400' });
+
 export default function FunText() {
   const scrollToBookshelf = () => {
     document
@@ -10,13 +14,13 @@ export default function FunText() {
     <div className="flex flex-col items-center gap-10">
       <div>
         <p
-          className="text-[80px] tracking-[1.6px] -rotate-[8deg] text-center hover:cursor-pointer"
+          className={`${instrumentSerif.className} text-[80px] tracking-[1.6px] -rotate-[8deg] text-center hover:cursor-pointer`}
           onClick={scrollToBookshelf}
         >
           How I wander
         </p>
       </div>
-      {/* <Line /> */}
+      <Line />
     </div>
   );
 }
