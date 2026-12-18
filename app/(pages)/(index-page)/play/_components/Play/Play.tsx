@@ -14,8 +14,8 @@ export default function Play() {
     >
       <RevealWrapper>
         <FunText />
-        <BookShelf />
         <CameraRoll />
+        <BookShelf />
       </RevealWrapper>
     </section>
   );

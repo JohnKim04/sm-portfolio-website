@@ -14,12 +14,11 @@ export default function FunText() {
     <div className="flex flex-col items-center gap-10">
       <div>
         <p
-          className={`${instrumentSerif.className} text-[80px] tracking-[1.6px] -rotate-[4deg] text-center hover:cursor-pointer`}
+          className={`${instrumentSerif.className} text-[80px] tracking-[1.6px] text-center hover:cursor-pointer`}
           onClick={scrollToBookshelf}
         >
-          Play
+          How I wander in my free time
         </p>
-        <h3>How I wander in my free time</h3>
       </div>
       <Line />
     </div>
