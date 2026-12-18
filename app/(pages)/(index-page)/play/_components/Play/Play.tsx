@@ -21,39 +21,49 @@ export default function Play() {
   );
 }
 
-// Resting tilt for each book, in reading order
-const bookTilts = [
-  '-rotate-[5deg]',
-  'rotate-[3deg]',
-  '-rotate-[2deg]',
-  'rotate-[6deg]',
-  'rotate-[4deg]',
-  '-rotate-[6deg]',
-  'rotate-[2deg]',
-  '-rotate-[3deg]',
+// Books scattered around the heading. left/top/width are % of the shelf area.
+const bookLayout = [
+  // above the heading
+  { left: 34, top: 2, width: 12, tilt: '-rotate-[8deg]' },
+  { left: 54, top: 0, width: 12, tilt: 'rotate-[9deg]' },
+  // either side of the heading
+  { left: 17, top: 22, width: 12, tilt: '-rotate-[11deg]' },
+  { left: 71, top: 24, width: 12, tilt: 'rotate-[10deg]' },
+  // below the heading
+  { left: 22, top: 60, width: 12, tilt: 'rotate-[12deg]' },
+  { left: 37, top: 66, width: 12, tilt: '-rotate-[7deg]' },
+  { left: 52, top: 65, width: 12, tilt: 'rotate-[6deg]' },
+  { left: 67, top: 61, width: 12, tilt: '-rotate-[11deg]' },
 ];
 
 function BookShelf() {
   return (
     <div
       id="bookshelf"
-      className="flex flex-col items-center gap-20 w-full scroll-mt-32"
+      className="flex flex-col items-center w-full scroll-mt-32"
     >
-      <div className="flex flex-col items-center gap-4 w-full">
-        <h3 className="text-4xl tracking-[0.72px]">On my bookshelf</h3>
-        <p>
-          Books that inspired me, made me think, and made me feel
-        </p>
-      </div>
-      <div className="grid w-full grid-cols-4 px-6 gap-x-8 gap-y-24 md:px-12 md:gap-x-16 lg:px-20 lg:gap-x-28">
-        {bookTilts.map((_, i) => (
+      <div className="relative w-[100vw] aspect-[16/10]">
+        <div className="absolute inset-0 flex items-center justify-center pointer-events-none">
+          <div className="flex flex-col items-center gap-4">
+            <h3 className="text-4xl tracking-[0.72px]">On my bookshelf</h3>
+            <p className="max-w-xs text-center">
+              Books that have challenged me, made me think, and made me feel.
+            </p>
+          </div>
+        </div>
+        {bookLayout.map((book, i) => (
           <Image
             key={i}
             src={`/about/books/book${i + 1}.png`}
             alt={`book ${i + 1}`}
             width={1000}
             height={1000}
-            className={`h-auto w-full transition-transform duration-300 hover:-translate-y-2 hover:rotate-0 motion-reduce:transition-none ${bookTilts[i]}`}
+            style={{
+              left: `${book.left}%`,
+              top: `${book.top}%`,
+              width: `${book.width}%`,
+            }}
+            className={`absolute h-auto drop-shadow-[0_14px_24px_rgba(0,0,0,0.18)] transition-transform duration-300 hover:-translate-y-2 hover:scale-105 hover:rotate-0 motion-reduce:transition-none ${book.tilt}`}
           />
         ))}
       </div>
