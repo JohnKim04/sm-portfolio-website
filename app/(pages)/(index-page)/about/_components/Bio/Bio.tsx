@@ -64,13 +64,10 @@ export default function Bio() {
         </div>
 
         <div className="flex flex-col gap-6 w-[60%]">
-          <h3 className="text-4xl tracking-[0.72px]">Nice to meet ya!</h3>
+          <h3 className="text-4xl tracking-[0.72px]">Hi, I'm Sam!</h3>
           <p>
-            Throughout my childhood, I had a fierce imagination and a desire to build things. I turned my ideas into reality through writing, drawing, and even building furniture for my dolls. I thoughtfully designed all of my relative's birthday cards
-            and chose the paint color of my dad's motorcycles. <br></br>{' '}
-            <br></br>I further fueled my creative endeavors at Design Tech High
-            School where I had the opportunity to thrive in a project-based
-            curriculum modeled after Stanford University's d.school. I discovered the intersection of human-centered design and technology, paving the way for my career in UX design, where I could continue to solve problems for people by wielding my creative and analytical skills.
+            I'm starting my career at Figma, where I currently lead product design for FigJam, the collaborative canvas for brainstorming and planning. I've owned everything from traditional feature work to eval pipelines to hillclimbing quality efforts. I've also touched other surfaces across our Collab Tools products, including Figma Slides and Specs.<br></br>{' '}
+            <br></br>In my first year of full-time experience, I've learned how to run with ambiguity, wear many hats, re-engineer my workflows, and ship work in a fast-paced environment. I'm energized by mission-driven opportunities that allow me to solve meaningful problems and I love collaborating with cross-functional teams to create delightful experiences.
           </p>
         </div>
       </section>

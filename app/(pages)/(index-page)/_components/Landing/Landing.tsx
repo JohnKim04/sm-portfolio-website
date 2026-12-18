@@ -85,7 +85,7 @@ export default function Landing() {
         <div className="flex flex-col gap-4">            
           <div className="flex items-center gap-1 animate-slide-header-down-delayed">
             <h4 className="">
-              Currently at{' '}
+              Currently leading design for FigJam, at{' '}
               <a
                 className="underline underline-offset-2 text-black"
                 href="https://figma.com/"
