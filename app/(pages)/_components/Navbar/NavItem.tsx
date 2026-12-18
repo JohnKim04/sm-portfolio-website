@@ -9,7 +9,6 @@ interface NavItemProps {
   bgColor: string;
   textColor: string;
   newTab?: boolean;
-  customSpacing?: string;
   animatePill?: boolean;
 }
 
@@ -19,7 +18,6 @@ export default function NavItem({
   bgColor,
   textColor,
   newTab,
-  customSpacing = '',
   animatePill,
 }: NavItemProps) {
   const isSelected = bgColor !== '';
@@ -27,7 +25,7 @@ export default function NavItem({
 
   if (newTab) {
     return (
-      <li className={`relative flex items-center py-2 px-6 pl-0 h-[48px] ${roundedClass} text-[18px] ${customSpacing}`}>
+      <li className={`relative flex items-center py-2 pl-5 pr-6 h-[48px] ${roundedClass} text-[18px]`}>
         {isSelected && (
           <motion.div
             layoutId={animatePill ? 'activeNavBg' : undefined}
@@ -42,7 +40,7 @@ export default function NavItem({
     );
   } else {
     return (
-      <li className={`relative flex items-center py-2 px-6 h-[48px] ${roundedClass} text-[18px] ${customSpacing}`}>
+      <li className={`relative flex items-center py-2 px-6 h-[48px] ${roundedClass} text-[18px]`}>
         {isSelected && (
           <motion.div
             layoutId={animatePill ? 'activeNavBg' : undefined}

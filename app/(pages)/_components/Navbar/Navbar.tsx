@@ -66,9 +66,9 @@ export default function Navbar() {
       <nav
         className={`flex items-center justify-center w-fit bg-white/40 backdrop-blur-[32px] border border-white/20 ${idleText} rounded-full font-dm-sans shadow-navbar`}
       >
-        <ul className="flex items-center gap-6 p-2 h-[64px] font-dm-sans text-xl leading-none">
-          {navItems.map((item, index) => (
-            <NavItem key={item.href} {...item} animatePill={animatePill} customSpacing={index === 0 ? '-mr-3' : ''} />
+        <ul className="flex items-center gap-2 p-2 h-[64px] font-dm-sans text-xl leading-none">
+          {navItems.map((item) => (
+            <NavItem key={item.href} {...item} animatePill={animatePill} />
           ))}
         </ul>
       </nav>
