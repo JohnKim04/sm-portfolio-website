@@ -30,13 +30,13 @@ export default function Hobbies() {
     },
   ];
   return (
-    <section className="pl-[15%] pr-[15%]">
+    <section className="px-[20%]">
       <RevealWrapper>
         <h3 className="text-4xl tracking-[0.72px]">
-          Designer, but also, lifelong learner and adventurer
+          Lifelong learner and adventurer
         </h3>
         <p className="pt-4 pb-8">
-          Jack of all trades, master of some. Some of the hobbies I've tried have stuck, and others I definitely need more practice with (driving stick shift, DJing, diversifying my cooking), but I'm always eager to try new things. Lately I've been up to:
+          Jack of all trades, master of some. Some of the hobbies I've tried have stuck, and others I definitely need more practice with (driving stick shift, DJing, diversifying my cooking), but I'm always eager to try new things!
         </p>
 
         <div className="grid grid-rows-2 grid-cols-3 gap-8">

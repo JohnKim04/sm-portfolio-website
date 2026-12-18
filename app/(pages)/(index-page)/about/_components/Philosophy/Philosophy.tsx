@@ -7,7 +7,7 @@ export default function Philosophy() {
   const textCardElements: TextCardProps[] = [
     {
       number: '01',
-      header: 'Empathy is like a magical superpower',
+      header: 'Empathy is legit a superpower',
       body: 'I strive to listen first and understand perspectives that differ from my lived experiences',
     },
     {
@@ -17,12 +17,12 @@ export default function Philosophy() {
     },
     {
       number: '03',
-      header: 'Take risks and embrace the unknown',
+      header: 'Embrace discomfort',
       body: 'I value new experiences that push me out of my comfort zone and I create opportunities for learning',
     },
   ];
   return (
-    <section className="pl-[15%] pr-[15%]">
+    <section className="px-[20%]">
       <RevealWrapper>
         <h3 className="text-4xl tracking-[0.72px]">
           My design (& life) philosophy

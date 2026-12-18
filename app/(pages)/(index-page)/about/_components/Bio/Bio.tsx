@@ -26,7 +26,7 @@ export default function Bio() {
   ];
   return (
     <RevealWrapper>
-      <section className="flex px-[13%] pt-[30vh] h-[80vh] gap-[118px]">
+      <section className="flex px-[20%] pt-[30vh] h-[80vh] gap-[64px]">
         {floatingImages
           .slice(3, 4)
           ?.map((image, index) => (
@@ -40,7 +40,7 @@ export default function Bio() {
             />
           ))}
 
-        <div className="flex relative w-[40%] h-full -mt-14 items-start">
+        <div className="flex relative w-[40%] h-full -mt-4 items-start">
           <Image
             src="/about/SamTMah.png"
             alt="Sam Photo"
